@@ -1,4 +1,4 @@
-#TrailsAlbum PRIVACY POLICY
+# TrailsAlbum PRIVACY POLICY
 
 **Last updated Jul 21, 2022**
 
@@ -14,7 +14,7 @@ From time to time, we may develop new or offer additional service.If the introdu
 We encourage you to read this Privacy Policy.
 
 
-###WHAT INFORMATION DO WE COLLECT, HOW AND FOR WHAT PURPOSES ARE WE USING IT, AND THE LEGAL BASIS FOR PROCESSING
+## WHAT INFORMATION DO WE COLLECT, HOW AND FOR WHAT PURPOSES ARE WE USING IT, AND THE LEGAL BASIS FOR PROCESSING
 
 We collect your Personal Data in a number of ways and for various purposes, as follows:
 
@@ -39,7 +39,7 @@ We use this information to provide you with better user experience, to administe
 
 We use this information because we have a legitimate business interest to monitor and improve your user experience with our Service.
 
-###HOW YOUR PERSONAL DATA IS SHARED
+## HOW YOUR PERSONAL DATA IS SHARED
 
 **Affiliates**
 
@@ -55,7 +55,7 @@ In certain circumstances, we may be legally required to share certain data held 
 We may disclose personal information if you give us your explicit consent.
 
 
-###RETAINING AND DELETING YOUR PERSONAL DATA
+## RETAINING AND DELETING YOUR PERSONAL DATA
 
 We keep your Personal Data only as long as necessary for that purpose or those purposes for which that data is collected, held and processed, and as permitted or required by law. 
 
@@ -65,7 +65,7 @@ All such retention will be subject to the implementation of appropriate technica
 
 If you request, we will delete or anonymise (to the extent applicable) your Personal Data so that it no longer identifies you, unless we are legally allowed or required to maintain certain Personal Data as further explained below regarding The Rights You Have Over Your Personal Data
 
-###CONTACT US
+## CONTACT US
 
 If you have any questions with regards to this Privacy Policy or requests concerning your personal data, please contact us by email at: admin@feitan.top.
 
