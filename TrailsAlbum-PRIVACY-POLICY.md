@@ -1,6 +1,6 @@
 #TrailsAlbum PRIVACY POLICY
 
-**Last updated Jul 17, 2022**
+**Last updated Jul 21, 2022**
 
 		
 
