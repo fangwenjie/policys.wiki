@@ -18,7 +18,7 @@ We encourage you to read this Privacy Policy.
 
 We collect your Personal Data in a number of ways and for various purposes, as follows:
 
-**Location Data**
+### Location Data
 
 When you use the Service, we will collect and process location data as part of the functionality of our Service, such as to provide route maps, route tracking and points of interest.
 
@@ -29,7 +29,7 @@ Our legal basis for this processing is your consent. Your device asks for your c
 * TrailsAlbum collects location data to enable TrailsAlbum traceing even when the app is closed or not in use.
 * TrailsAlbum collects location data ,when user location user's location info by user self.
 
-**Device Information**
+### Device Information
 
 As described below, we collect information from and about the devices you use with our Service. Information we obtain from these devices includes: information such as the operating system, browser type, unique identifiers, device IDs, data you allow us to receive through device settings you turn on (such as access to your GPS location, camera or photos), information such as the name of your mobile operator, language, time zone, mobile phone number, and IP address.
 
@@ -41,15 +41,15 @@ We use this information because we have a legitimate business interest to monito
 
 ## HOW YOUR PERSONAL DATA IS SHARED
 
-**Affiliates**
+### Affiliates
 
 We may share any or all of your Personal Data with any affiliates or subsidiaries or partners of the Company, insofar as reasonably necessary for the purposes, and on the legal bases, set out in this Privacy Policy.
 
-**Publicly Available Information**
+### Publicly Available Information
 
 It is your choice whether to include personal information within the Content on your account, and you can control the privacy and choose whether that information is public or private, so visible to the public (or other users) or not, by using the Setting page.
 
-**Other Circumstances**
+### Other Circumstances
 In certain circumstances, we may be legally required to share certain data held by us, which may include your Personal Data, for example, where we are involved in legal proceedings, where we are complying with legal obligations, a court order, or a governmental authority as further set forth under Legal Requirements
 
 We may disclose personal information if you give us your explicit consent.
